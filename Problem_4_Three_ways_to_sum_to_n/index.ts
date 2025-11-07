@@ -1,0 +1,1 @@
+console.log('Testing Problem 4: Three ways to sum to n')
